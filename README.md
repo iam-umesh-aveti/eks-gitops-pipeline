@@ -130,7 +130,7 @@ Errors:
 
 ---
 
-# 4.** Installed kubectl and AWS CLI**
+#4. **Installed kubectl and AWS CLI**
 
 Installed:
 - **kubectl**
@@ -160,7 +160,7 @@ aws eks update-kubeconfig \
 
 ---
 
-# 5. **Verified IAM Role Access**
+#5. **Verified IAM Role Access**
 
 Command used:
 
