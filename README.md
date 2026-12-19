@@ -82,7 +82,7 @@ Everything becomes manual:
 
 ---
 
-# 2. **Installed Kubernetes and Kubernetes CLI Plugins in Jenkins**
+## 2. **Installed Kubernetes and Kubernetes CLI Plugins in Jenkins**
 
 Installed:
 - **Kubernetes Plugin**
@@ -108,7 +108,7 @@ Jenkins cannot:
 
 ---
 
-# 3. **Added IAM Role with ECR and EKS Access**
+## 3. **Added IAM Role with ECR and EKS Access**
 
 Attached IAM role to EC2 instance.
 
@@ -130,7 +130,7 @@ Errors:
 
 ---
 
-# 4. **Installed kubectl and AWS CLI**
+## 4. **Installed kubectl and AWS CLI**
 
 Installed:
 - **kubectl**
@@ -160,7 +160,7 @@ aws eks update-kubeconfig \
 
 ---
 
-# 5. **Verified IAM Role Access**
+## 5. **Verified IAM Role Access**
 
 Command used:
 
@@ -176,7 +176,7 @@ We may continue setup without proper AWS authentication and later face permissio
 
 ---
 
-# 6. **Connected kubectl to EKS Cluster**
+## 6. **Connected kubectl to EKS Cluster**
 
 Command used:
 
@@ -212,7 +212,7 @@ The connection to the server localhost:8080 was refused
 
 # Jenkins Kubernetes Cloud Setup
 
-# 7. **Added Kubernetes Cloud in Jenkins**
+## 7. **Added Kubernetes Cloud in Jenkins**
 
 Configured:
 - Kubernetes cloud
@@ -253,7 +253,7 @@ Helm deployments fail.
 
 ---
 
-# 8. **Added Kubernetes Certificate Key**
+## 8. **Added Kubernetes Certificate Key**
 
 Command used:
 
@@ -276,7 +276,7 @@ certificate verify failed
 
 ---
 
-# 9. **Added RBAC Permissions**
+## 9. **Added RBAC Permissions**
 
 Created RBAC YAML:
 - ServiceAccount
@@ -308,7 +308,7 @@ Jenkins dynamic agents will fail.
 
 ---
 
-# 10. **Created AWS Credentials for Kaniko**
+## 10. **Created AWS Credentials for Kaniko**
 
 Added:
 - `AWS_ACCESS_KEY_ID`
@@ -331,7 +331,7 @@ Image push fails.
 
 ---
 
-# 11. **Added Additional ServiceAccount Access for Helm**
+## 11. **Added Additional ServiceAccount Access for Helm**
 
 Created:
 
@@ -379,7 +379,7 @@ Many beginners misunderstand this point.
 
 ---
 
-# 12. **Jenkins Build Success**
+## 12. **Jenkins Build Success**
 
 Pipeline stages executed:
 - Checkout code
@@ -397,7 +397,7 @@ This confirms:
 
 ---
 
-# 13. **Installed ArgoCD and Verified Through UI**
+## 13. **Installed ArgoCD and Verified Through UI**
 
 Installed ArgoCD in EKS cluster.
 
