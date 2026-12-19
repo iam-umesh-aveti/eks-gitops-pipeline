@@ -108,7 +108,7 @@ Jenkins cannot:
 
 ---
 
-# 3.** Added IAM Role with ECR and EKS Access**
+# 3. **Added IAM Role with ECR and EKS Access**
 
 Attached IAM role to EC2 instance.
 
@@ -130,7 +130,7 @@ Errors:
 
 ---
 
-# 4. ** Installed kubectl and AWS CLI**
+# 4. **Installed kubectl and AWS CLI**
 
 Installed:
 - **kubectl**
