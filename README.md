@@ -1,4 +1,4 @@
-# Eks-Gitops-Pipeline
+# EKS-GitOps-Pipeline
 
 Production-grade CI/CD and GitOps platform using Jenkins, Kubernetes, Helm, Kaniko, AWS EKS, and ArgoCD.
 
